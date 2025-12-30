@@ -56,4 +56,4 @@ git clone https://github.com/Thanwisut/S7IAM-PHISH
 cd S7IAM-PHISH
 chmod +x start.sh
 ./start.sh
-```
+`Termuxmux
